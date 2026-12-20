@@ -1,8 +1,8 @@
 # 2027 金融银行保险校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的金融银行保险方向的校招岗位（含银行、保险、投融资与金融中后台岗位），共 129 个，每天自动更新。
+最近 30 天企业官网新发布的金融银行保险方向的校招岗位（含银行、保险、投融资与金融中后台岗位），共 112 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_finance_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,9 +50,9 @@
 
 ## 目录
 
-- [保险](#保险)（50）
-- [投融资](#投融资)（38）
-- [中后台](#中后台)（34）
+- [保险](#保险)（44）
+- [投融资](#投融资)（36）
+- [中后台](#中后台)（25）
 - [银行](#银行)（7）
 
 ## 保险
@@ -103,12 +103,6 @@
 | 阳光财产保险 | 产险水险核保方向 ｜ 2027雏鹰管培生(J22552) | 北京 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1173159.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9) |
 | 阳光财产保险 | 产险水险核保方向 ｜ 2027雏鹰管培生(J22552) | 北京 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1171062.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9) |
 | 太保财险 | 青海-管理培训生（2027） | — | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1165823.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9) |
-| 中汇人寿保险 | 产品精算类 | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161006.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9) |
-| 中汇人寿保险 | 运营管理类 | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161004.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9) |
-| 中汇人寿保险股份有限公司广东分公司 | 运营管理类 | 广州 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160995.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9) |
-| 中汇人寿保险股份有限公司河北分公司 | 运营管理类 | 石家庄 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160978.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9) |
-| 中汇人寿保险股份有限公司北京分公司 | 运营管理类 | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160971.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9) |
-| 中汇人寿保险 | 运营作业类 | 郑州 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160967.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9) |
 
 ## 投融资
 
@@ -150,8 +144,6 @@
 | 仁发投资 | 管培生（募资经理方向） | — | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165825.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84) |
 | 仁发投资 | 管培生（投资经理方向） | — | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165826.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84) |
 | 天润新能 | 27届校招-投资助理(J24532) | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1166226.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84) |
-| 中汇人寿保险 | 投资管理类 | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161012.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84) |
-| 三花智控 | 2027届全球管培生（金融投资） | 杭州 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161136.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84) |
 
 ## 中后台
 
@@ -182,15 +174,6 @@
 | 中建投信托 | 内控管理岗(J10083) | 杭州 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1173491.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
 | 富德生命人寿 | 2026年校园招聘-业务支持岗 | 济南 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1166021.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
 | 富德生命人寿 | 2026年校园招聘-企划岗 | 济南 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1166022.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
-| 中汇人寿保险 | 监督审查类 | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161001.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
-| 中汇人寿保险股份有限公司上海分公司 | 风控合规类 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160998.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
-| 中汇人寿保险股份有限公司四川分公司 | 风控合规类 | 成都 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160992.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
-| 中汇人寿保险股份有限公司青岛分公司 | 风控合规类 | 青岛 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160988.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
-| 中汇人寿保险股份有限公司河南分公司 | 运营管理类 | 漯河 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160985.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
-| 中汇人寿保险股份有限公司河南分公司 | 风控合规类 | 郑州 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160984.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
-| 中汇人寿保险股份有限公司河北分公司 | 风控合规类 | 石家庄 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160980.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
-| 中汇人寿保险股份有限公司吉林分公司 | 运营管理类 | 长春、吉林、延边朝鲜族自治州 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160974.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
-| 中汇人寿保险股份有限公司吉林分公司 | 综合管理类 | 长春、吉林、延边朝鲜族自治州 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160972.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
 
 ## 银行
 
