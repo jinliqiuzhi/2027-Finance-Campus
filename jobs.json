@@ -1,7 +1,304 @@
 {
-  "updated": "2026-12-24",
-  "from": "2026-11-25",
+  "updated": "2026-12-25",
+  "from": "2026-11-26",
   "jobs": [
+    {
+      "id": 1224917,
+      "title": "战略管培生",
+      "company": "齐心集团",
+      "brand": "齐心集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2uLKiBuVuE1yNW6d2zdIlT.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://comix.zhiye.com/campus/detail?jobAdId=c6e76a6b-27fe-4f35-8029-769feb7c91e4",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "金融",
+      "subcategory": "投融资",
+      "category_l3": "行业研究",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "经济学",
+        "金融学",
+        "投资学",
+        "法学",
+        "财务管理"
+      ],
+      "graduation_requirement": "2027届全日制本科及以上毕业生，财务管理、金融学、投资学、经济学、法学等相关专业；",
+      "major_requirement": "2027届全日制本科及以上毕业生，财务管理、金融学、投资学、经济学、法学等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析能力",
+        "市场洞察分析能力",
+        "报告撰写"
+      ],
+      "posted_at": "2026-12-24T03:46:30",
+      "first_seen_at": "2026-12-24T21:04:43.808045",
+      "last_seen_at": "2026-12-24T21:05:13.376967"
+    },
+    {
+      "id": 1225075,
+      "title": "人保寿险-甘肃分公司-综合类-基础管理岗-2027届校招（陇南）(J81184)",
+      "company": "人保寿险甘肃分公司",
+      "brand": "人保寿险甘肃分公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://picc.zhiye.com/campus/detail?jobAdId=199ae3f4-7344-4ac6-9181-ef05bd8c089f",
+      "status": "open",
+      "cities": [
+        "陇南"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "甘肃",
+          "city": "陇南"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "保险学",
+        "法律英语"
+      ],
+      "graduation_requirement": "人保寿险-甘肃分公司-综合类-基础管理岗-2027届校招（陇南）(J81184)",
+      "major_requirement": "本科及以上学历，经济、保险、法律专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "各类办公软件",
+        "基本政策和监管机构的相关要求",
+        "公司的管理制度和流程"
+      ],
+      "posted_at": "2026-12-24T03:17:24",
+      "first_seen_at": "2026-12-24T21:48:21.959212",
+      "last_seen_at": "2026-12-24T21:49:32.234468"
+    },
+    {
+      "id": 1225076,
+      "title": "人保寿险-甘肃分公司-综合类-基础管理岗-2027届校招（天水）(J81183)",
+      "company": "中国人保",
+      "brand": "中国人保",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://picc.zhiye.com/campus/detail?jobAdId=efa91c4e-9adc-4b01-80a5-13f6016fd801",
+      "status": "open",
+      "cities": [
+        "天水"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "甘肃",
+          "city": "天水"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "保险学",
+        "法律英语"
+      ],
+      "graduation_requirement": "人保寿险-甘肃分公司-综合类-基础管理岗-2027届校招（天水）(J81183)",
+      "major_requirement": "本科及以上学历，经济、保险、法律专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "各类办公软件",
+        "基本政策和监管机构的相关要求",
+        "公司的管理制度和流程"
+      ],
+      "posted_at": "2026-12-24T03:16:56",
+      "first_seen_at": "2026-12-24T21:48:21.959212",
+      "last_seen_at": "2026-12-24T21:49:27.230176"
+    },
+    {
+      "id": 1225077,
+      "title": "人保寿险-甘肃分公司-综合类-基础管理岗-2027届校招（兰州）(J81182)",
+      "company": "人保寿险甘肃分公司",
+      "brand": "人保寿险甘肃分公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://picc.zhiye.com/campus/detail?jobAdId=59db058e-fe30-49b6-bd20-45e51dbe4728",
+      "status": "open",
+      "cities": [
+        "兰州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "甘肃",
+          "city": "兰州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "保险学",
+        "法律英语"
+      ],
+      "graduation_requirement": "人保寿险-甘肃分公司-综合类-基础管理岗-2027届校招（兰州）(J81182)",
+      "major_requirement": "本科及以上学历，经济、保险、法律专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "各类办公软件",
+        "基本政策和监管机构的相关要求"
+      ],
+      "posted_at": "2026-12-24T03:16:28",
+      "first_seen_at": "2026-12-24T21:48:21.959212",
+      "last_seen_at": "2026-12-24T21:49:39.413047"
+    },
+    {
+      "id": 1225079,
+      "title": "人保寿险-甘肃分公司-综合类-战略服务岗-2027届校招（省分本部）(J81179)",
+      "company": "人保寿险甘肃省分公司",
+      "brand": "人保寿险甘肃省分公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://picc.zhiye.com/campus/detail?jobAdId=fb20d13a-3cc8-463c-8c02-1cc92ef5657b",
+      "status": "open",
+      "cities": [
+        "兰州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "甘肃",
+          "city": "兰州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "保险学",
+        "法律英语"
+      ],
+      "graduation_requirement": "人保寿险-甘肃分公司-综合类-战略服务岗-2027届校招（省分本部）(J81179)",
+      "major_requirement": "本科及以上学历，经济、保险、法律专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "各类办公软件",
+        "基本政策和监管机构的相关要求"
+      ],
+      "posted_at": "2026-12-24T03:04:30",
+      "first_seen_at": "2026-12-24T21:48:21.959212",
+      "last_seen_at": "2026-12-24T21:49:23.691056"
+    },
     {
       "id": 1221647,
       "title": "江门分行个贷业务团队长",
@@ -50,7 +347,7 @@
       "skills": [],
       "posted_at": "2026-12-23T11:04:20",
       "first_seen_at": "2026-12-23T19:11:26.409429",
-      "last_seen_at": "2026-12-23T19:12:14.191416"
+      "last_seen_at": "2026-12-24T19:13:10.176494"
     },
     {
       "id": 1223103,
@@ -104,7 +401,7 @@
       "skills": [],
       "posted_at": "2026-12-23T03:46:33",
       "first_seen_at": "2026-12-23T20:54:23.574397",
-      "last_seen_at": "2026-12-23T21:00:46.810615"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1223146,
@@ -159,7 +456,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T21:02:27.283102",
-      "last_seen_at": "2026-12-23T21:04:40.877570"
+      "last_seen_at": "2026-12-24T19:34:48.350932"
     },
     {
       "id": 1219678,
@@ -211,7 +508,7 @@
       "skills": [],
       "posted_at": "2026-12-22T06:33:42",
       "first_seen_at": "2026-12-22T19:06:57.593284",
-      "last_seen_at": "2026-12-23T19:05:55.449135"
+      "last_seen_at": "2026-12-24T19:06:48.406585"
     },
     {
       "id": 1220261,
@@ -282,7 +579,7 @@
       ],
       "posted_at": "2026-12-21T18:40:35",
       "first_seen_at": "2026-12-22T19:42:49.592362",
-      "last_seen_at": "2026-12-23T19:43:48.366871"
+      "last_seen_at": "2026-12-24T19:57:34.741279"
     },
     {
       "id": 1219451,
@@ -347,7 +644,7 @@
       ],
       "posted_at": "2026-12-21T09:35:45",
       "first_seen_at": "2026-12-21T22:38:56.530950",
-      "last_seen_at": "2026-12-23T22:41:23.755772"
+      "last_seen_at": "2026-12-24T22:42:39.622909"
     },
     {
       "id": 1217367,
@@ -395,7 +692,7 @@
       "skills": [],
       "posted_at": "2026-12-21T08:35:52",
       "first_seen_at": "2026-12-21T19:07:52.170362",
-      "last_seen_at": "2026-12-23T19:07:52.248616"
+      "last_seen_at": "2026-12-24T19:09:45.841236"
     },
     {
       "id": 1219309,
@@ -450,7 +747,7 @@
       "skills": [],
       "posted_at": "2026-12-21T01:28:30",
       "first_seen_at": "2026-12-21T21:48:22.737758",
-      "last_seen_at": "2026-12-23T21:44:22.177900"
+      "last_seen_at": "2026-12-24T21:48:21.959212"
     },
     {
       "id": 1218226,
@@ -512,7 +809,7 @@
       ],
       "posted_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T19:59:51.881953",
-      "last_seen_at": "2026-12-23T19:51:53.008610"
+      "last_seen_at": "2026-12-24T19:47:58.863927"
     },
     {
       "id": 1218834,
@@ -564,7 +861,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1218833,
@@ -621,7 +918,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1218831,
@@ -676,7 +973,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1215220,
@@ -729,7 +1026,7 @@
       "skills": [],
       "posted_at": "2026-12-18T05:42:39",
       "first_seen_at": "2026-12-18T19:10:16.922376",
-      "last_seen_at": "2026-12-23T19:12:21.800383"
+      "last_seen_at": "2026-12-24T19:11:20.137208"
     },
     {
       "id": 1216350,
@@ -786,7 +1083,7 @@
       ],
       "posted_at": "2026-12-18T03:05:48",
       "first_seen_at": "2026-12-18T21:00:45.854684",
-      "last_seen_at": "2026-12-23T21:02:22.736918"
+      "last_seen_at": "2026-12-24T20:30:43.221052"
     },
     {
       "id": 1214066,
@@ -833,7 +1130,7 @@
       "skills": [],
       "posted_at": "2026-12-17T02:22:17",
       "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1213171,
@@ -885,7 +1182,7 @@
       ],
       "posted_at": "2026-12-17T00:37:30",
       "first_seen_at": "2026-12-17T19:05:48.169724",
-      "last_seen_at": "2026-12-23T19:07:06.122234"
+      "last_seen_at": "2026-12-24T19:08:11.587592"
     },
     {
       "id": 1212227,
@@ -943,7 +1240,7 @@
       ],
       "posted_at": "2026-12-16T09:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1212224,
@@ -1006,7 +1303,7 @@
       ],
       "posted_at": "2026-12-16T09:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1212223,
@@ -1065,7 +1362,7 @@
       ],
       "posted_at": "2026-12-16T09:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1212219,
@@ -1126,7 +1423,7 @@
       ],
       "posted_at": "2026-12-16T09:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1212218,
@@ -1182,7 +1479,7 @@
       ],
       "posted_at": "2026-12-16T09:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1212207,
@@ -1233,7 +1530,7 @@
       ],
       "posted_at": "2026-12-16T06:19:41",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1212870,
@@ -1296,7 +1593,7 @@
       ],
       "posted_at": "2026-12-16T03:43:10",
       "first_seen_at": "2026-12-16T21:38:19.916975",
-      "last_seen_at": "2026-12-23T21:44:22.177900"
+      "last_seen_at": "2026-12-24T21:48:21.959212"
     },
     {
       "id": 1211468,
@@ -1346,7 +1643,7 @@
       "skills": [],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:23:46.605437",
-      "last_seen_at": "2026-12-23T19:24:58.531426"
+      "last_seen_at": "2026-12-24T19:26:47.739082"
     },
     {
       "id": 1211467,
@@ -1410,7 +1707,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:23:46.605437",
-      "last_seen_at": "2026-12-23T19:24:58.531426"
+      "last_seen_at": "2026-12-24T19:26:47.739082"
     },
     {
       "id": 1211461,
@@ -1472,7 +1769,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:23:46.605437",
-      "last_seen_at": "2026-12-23T19:24:58.531426"
+      "last_seen_at": "2026-12-24T19:26:47.739082"
     },
     {
       "id": 1211425,
@@ -1522,7 +1819,7 @@
       "skills": [],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:21:29.408607",
-      "last_seen_at": "2026-12-23T19:21:41.571843"
+      "last_seen_at": "2026-12-24T19:23:41.489690"
     },
     {
       "id": 1211424,
@@ -1572,7 +1869,7 @@
       "skills": [],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:21:29.408607",
-      "last_seen_at": "2026-12-23T19:21:41.571843"
+      "last_seen_at": "2026-12-24T19:23:41.489690"
     },
     {
       "id": 1210457,
@@ -1638,7 +1935,7 @@
       ],
       "posted_at": "2026-12-15T07:16:04",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1210455,
@@ -1710,7 +2007,7 @@
       ],
       "posted_at": "2026-12-15T07:15:20",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1210456,
@@ -1775,7 +2072,7 @@
       ],
       "posted_at": "2026-12-15T07:13:32",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1210601,
@@ -1828,7 +2125,7 @@
       ],
       "posted_at": "2026-12-15T05:44:56",
       "first_seen_at": "2026-12-15T21:04:34.887481",
-      "last_seen_at": "2026-12-23T21:18:48.003234"
+      "last_seen_at": "2026-12-24T21:22:44.899244"
     },
     {
       "id": 1209008,
@@ -1882,7 +2179,7 @@
       ],
       "posted_at": "2026-12-15T03:57:11",
       "first_seen_at": "2026-12-15T19:21:04.194292",
-      "last_seen_at": "2026-12-23T19:55:03.151062"
+      "last_seen_at": "2026-12-24T19:57:17.272262"
     },
     {
       "id": 1210338,
@@ -1939,62 +2236,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
-    },
-    {
-      "id": 1207923,
-      "title": "客户服务综合岗",
-      "company": "创元期货股份有限公司太仓分公司",
-      "brand": "创元期货股份有限公司太仓分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44Innh2ObAfH5aIv34FOioA.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231411561011348752",
-      "status": "open",
-      "cities": [
-        "苏州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "苏州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "金融",
-      "subcategory": "中后台",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "经济学类",
-        "管理学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上学历，经济学类、管理学类优先，优秀者可适当放宽专业要求",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 5000,
-      "salary_max": 10000,
-      "skills": [
-        "沟通能力与表达能力",
-        "期货从业资格证"
-      ],
-      "posted_at": "2026-12-14T10:27:12",
-      "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1207743,
@@ -2051,7 +2293,7 @@
       ],
       "posted_at": "2026-12-14T09:59:23",
       "first_seen_at": "2026-12-14T21:04:41.275400",
-      "last_seen_at": "2026-12-23T21:02:22.736918"
+      "last_seen_at": "2026-12-24T20:30:43.221052"
     },
     {
       "id": 1208267,
@@ -2103,7 +2345,7 @@
       "skills": [],
       "posted_at": "2026-12-14T01:06:43",
       "first_seen_at": "2026-12-14T21:44:20.592141",
-      "last_seen_at": "2026-12-23T21:44:22.177900"
+      "last_seen_at": "2026-12-24T21:48:21.959212"
     },
     {
       "id": 1210196,
@@ -2155,7 +2397,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-15T20:49:15.301342",
-      "last_seen_at": "2026-12-23T21:06:24.433008"
+      "last_seen_at": "2026-12-24T20:58:46.089104"
     },
     {
       "id": 1210195,
@@ -2215,7 +2457,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-15T20:49:15.301342",
-      "last_seen_at": "2026-12-23T21:06:24.433008"
+      "last_seen_at": "2026-12-24T20:58:46.089104"
     },
     {
       "id": 1205745,
@@ -2275,7 +2517,7 @@
       ],
       "posted_at": "2026-12-11T11:07:55",
       "first_seen_at": "2026-12-12T01:24:59.206073",
-      "last_seen_at": "2026-12-23T21:44:22.177900"
+      "last_seen_at": "2026-12-24T21:48:21.959212"
     },
     {
       "id": 1204321,
@@ -2330,7 +2572,7 @@
       ],
       "posted_at": "2026-12-11T03:16:44",
       "first_seen_at": "2026-12-11T19:37:32.257219",
-      "last_seen_at": "2026-12-23T19:03:38.290074"
+      "last_seen_at": "2026-12-24T19:04:16.952902"
     },
     {
       "id": 1203838,
@@ -2383,7 +2625,7 @@
       ],
       "posted_at": "2026-12-11T03:14:31",
       "first_seen_at": "2026-12-11T18:42:56.768382",
-      "last_seen_at": "2026-12-23T21:26:24.830498"
+      "last_seen_at": "2026-12-24T21:30:48.338243"
     },
     {
       "id": 1205324,
@@ -2437,7 +2679,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1202324,
@@ -2488,7 +2730,7 @@
       "skills": [],
       "posted_at": "2026-12-10T09:37:37",
       "first_seen_at": "2026-12-10T20:21:58.562759",
-      "last_seen_at": "2026-12-23T19:05:55.449135"
+      "last_seen_at": "2026-12-24T19:06:48.406585"
     },
     {
       "id": 1203076,
@@ -2550,7 +2792,7 @@
       ],
       "posted_at": "2026-12-10T07:32:17",
       "first_seen_at": "2026-12-10T21:36:11.753907",
-      "last_seen_at": "2026-12-23T20:25:29.631814"
+      "last_seen_at": "2026-12-24T20:31:54.245069"
     },
     {
       "id": 1202327,
@@ -2610,7 +2852,7 @@
       ],
       "posted_at": "2026-12-10T05:56:55",
       "first_seen_at": "2026-12-10T20:21:58.562759",
-      "last_seen_at": "2026-12-23T19:05:55.449135"
+      "last_seen_at": "2026-12-24T19:06:48.406585"
     },
     {
       "id": 1202329,
@@ -2668,7 +2910,7 @@
       ],
       "posted_at": "2026-12-10T05:37:34",
       "first_seen_at": "2026-12-10T20:21:58.562759",
-      "last_seen_at": "2026-12-23T19:05:55.449135"
+      "last_seen_at": "2026-12-24T19:06:48.406585"
     },
     {
       "id": 1202646,
@@ -2720,7 +2962,7 @@
       ],
       "posted_at": "2026-12-10T05:00:00",
       "first_seen_at": "2026-12-10T20:52:19.757701",
-      "last_seen_at": "2026-12-23T21:06:23.668026"
+      "last_seen_at": "2026-12-24T20:34:50.530281"
     },
     {
       "id": 1205751,
@@ -2782,7 +3024,7 @@
       ],
       "posted_at": "2026-12-10T01:41:31",
       "first_seen_at": "2026-12-12T01:24:59.206073",
-      "last_seen_at": "2026-12-23T21:44:22.177900"
+      "last_seen_at": "2026-12-24T21:48:21.959212"
     },
     {
       "id": 1205753,
@@ -2843,7 +3085,7 @@
       ],
       "posted_at": "2026-12-10T01:40:08",
       "first_seen_at": "2026-12-12T01:24:59.206073",
-      "last_seen_at": "2026-12-23T21:44:22.177900"
+      "last_seen_at": "2026-12-24T21:48:21.959212"
     },
     {
       "id": 1200587,
@@ -2901,7 +3143,7 @@
       ],
       "posted_at": "2026-12-09T07:37:49",
       "first_seen_at": "2026-12-09T20:46:31.071722",
-      "last_seen_at": "2026-12-23T21:02:22.736918"
+      "last_seen_at": "2026-12-24T20:30:43.221052"
     },
     {
       "id": 1201168,
@@ -2956,7 +3198,7 @@
       "skills": [],
       "posted_at": "2026-12-09T06:12:55",
       "first_seen_at": "2026-12-09T21:32:07.613828",
-      "last_seen_at": "2026-12-23T21:18:48.003234"
+      "last_seen_at": "2026-12-24T21:22:44.899244"
     },
     {
       "id": 1201169,
@@ -3012,7 +3254,7 @@
       "skills": [],
       "posted_at": "2026-12-09T06:08:35",
       "first_seen_at": "2026-12-09T21:32:07.613828",
-      "last_seen_at": "2026-12-23T21:18:48.003234"
+      "last_seen_at": "2026-12-24T21:22:44.899244"
     },
     {
       "id": 1201313,
@@ -3061,7 +3303,7 @@
       "skills": [],
       "posted_at": "2026-12-09T02:23:18",
       "first_seen_at": "2026-12-09T21:55:17.613356",
-      "last_seen_at": "2026-12-23T21:52:34.357823"
+      "last_seen_at": "2026-12-24T21:56:44.534014"
     },
     {
       "id": 1200589,
@@ -3162,7 +3404,7 @@
       "skills": [],
       "posted_at": "2026-12-09T02:20:37",
       "first_seen_at": "2026-12-09T20:46:31.071722",
-      "last_seen_at": "2026-12-23T21:02:22.736918"
+      "last_seen_at": "2026-12-24T20:30:43.221052"
     },
     {
       "id": 1201922,
@@ -3234,7 +3476,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-10T19:26:25.518550",
-      "last_seen_at": "2026-12-23T19:19:42.839832"
+      "last_seen_at": "2026-12-24T19:21:40.460756"
     },
     {
       "id": 1200911,
@@ -3287,7 +3529,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1198130,
@@ -3338,7 +3580,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1198094,
@@ -3411,7 +3653,7 @@
       "skills": [],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1198093,
@@ -3484,7 +3726,7 @@
       "skills": [],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1198092,
@@ -3557,7 +3799,7 @@
       "skills": [],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1198091,
@@ -3630,7 +3872,7 @@
       "skills": [],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1198090,
@@ -3703,7 +3945,7 @@
       "skills": [],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1198160,
@@ -3757,60 +3999,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
-    },
-    {
-      "id": 1194575,
-      "title": "策源与赋能运营",
-      "company": "上海科技创业投资（集团）有限公司",
-      "brand": "上海科技创业投资",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://shgzwzp.fsg.com.cn/xl#/qjqs/details?JobID=45720",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "金融",
-      "subcategory": "投融资",
-      "category_l3": "其他投融资职位",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": "硕士及以上学历，理工科或经济管理相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 190000,
-      "salary_max": 190000,
-      "skills": [
-        "孵化器、中试平台、概念验证中心运营模式",
-        "高校院所科研体系、产业合作及股权投资运作",
-        "项目筛选、管理与协调沟通能力"
-      ],
-      "posted_at": "2026-12-07T09:24:27",
-      "first_seen_at": "2026-12-07T19:19:52.601357",
-      "last_seen_at": "2026-12-23T19:15:08.220866"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1197413,
@@ -3867,7 +4056,7 @@
       ],
       "posted_at": "2026-12-07T05:44:35.585953",
       "first_seen_at": "2026-12-08T19:52:45.512116",
-      "last_seen_at": "2026-12-23T21:22:23.297495"
+      "last_seen_at": "2026-12-24T21:26:33.985154"
     },
     {
       "id": 1194670,
@@ -3932,7 +4121,7 @@
       ],
       "posted_at": "2026-12-07T00:41:43",
       "first_seen_at": "2026-12-07T19:26:19.096851",
-      "last_seen_at": "2026-12-23T19:19:42.839832"
+      "last_seen_at": "2026-12-24T19:21:40.460756"
     },
     {
       "id": 1196671,
@@ -3985,7 +4174,7 @@
       "skills": [],
       "posted_at": "2026-12-07T00:39:48",
       "first_seen_at": "2026-12-08T19:18:05.309283",
-      "last_seen_at": "2026-12-23T21:18:48.003234"
+      "last_seen_at": "2026-12-24T21:22:44.899244"
     },
     {
       "id": 1197385,
@@ -4044,7 +4233,7 @@
       ],
       "posted_at": "2026-12-07T00:28:27",
       "first_seen_at": "2026-12-08T19:50:03.901165",
-      "last_seen_at": "2026-12-23T21:26:58.254035"
+      "last_seen_at": "2026-12-24T21:30:37.493075"
     },
     {
       "id": 1196050,
@@ -4095,7 +4284,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1195988,
@@ -4149,59 +4338,7 @@
       ],
       "posted_at": "2026-12-05T12:39:14",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
-    },
-    {
-      "id": 1195990,
-      "title": "人保寿险-深圳市分公司-综合类-营销员管理岗-（个人保险部）(J79491)",
-      "company": "中国人民人寿保险股份有限公司深圳市分公司",
-      "brand": "中国人保",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3fHbye23oJKf1ZV6wN2pi6ld.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=230119858287674205",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "金融",
-      "subcategory": "保险",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "人工智能",
-        "科技艺术"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "专业不限，科技、人工智能，数据等理工科专业优先",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "各类办公软件"
-      ],
-      "posted_at": "2026-12-05T12:34:47",
-      "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1192694,
@@ -4253,7 +4390,7 @@
       ],
       "posted_at": "2026-12-04T08:40:00",
       "first_seen_at": "2026-12-04T20:25:42.773455",
-      "last_seen_at": "2026-12-23T21:18:48.003234"
+      "last_seen_at": "2026-12-24T21:22:44.899244"
     },
     {
       "id": 1192828,
@@ -4314,7 +4451,7 @@
       ],
       "posted_at": "2026-12-04T08:30:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1192752,
@@ -4395,7 +4532,7 @@
       ],
       "posted_at": "2026-12-04T08:14:58",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1192747,
@@ -4476,7 +4613,7 @@
       ],
       "posted_at": "2026-12-04T08:13:30",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1192060,
@@ -4531,7 +4668,7 @@
       ],
       "posted_at": "2026-12-04T02:23:42",
       "first_seen_at": "2026-12-04T19:26:16.574681",
-      "last_seen_at": "2026-12-23T19:19:42.839832"
+      "last_seen_at": "2026-12-24T19:21:40.460756"
     },
     {
       "id": 1191853,
@@ -4584,7 +4721,7 @@
       ],
       "posted_at": "2026-12-04T02:23:42",
       "first_seen_at": "2026-12-04T19:11:33.465162",
-      "last_seen_at": "2026-12-23T19:09:59.592146"
+      "last_seen_at": "2026-12-24T19:12:01.909895"
     },
     {
       "id": 1191724,
@@ -4637,7 +4774,7 @@
       ],
       "posted_at": "2026-12-04T02:23:42",
       "first_seen_at": "2026-12-04T19:05:04.130304",
-      "last_seen_at": "2026-12-23T19:06:16.317857"
+      "last_seen_at": "2026-12-24T19:07:18.308629"
     },
     {
       "id": 1192059,
@@ -4694,7 +4831,7 @@
       ],
       "posted_at": "2026-12-04T02:14:35",
       "first_seen_at": "2026-12-04T19:26:16.574681",
-      "last_seen_at": "2026-12-23T19:19:42.839832"
+      "last_seen_at": "2026-12-24T19:21:40.460756"
     },
     {
       "id": 1191852,
@@ -4753,7 +4890,7 @@
       ],
       "posted_at": "2026-12-04T02:14:35",
       "first_seen_at": "2026-12-04T19:11:33.465162",
-      "last_seen_at": "2026-12-23T19:09:59.592146"
+      "last_seen_at": "2026-12-24T19:12:01.909895"
     },
     {
       "id": 1192264,
@@ -4807,7 +4944,7 @@
       ],
       "posted_at": "2026-12-04T01:38:03",
       "first_seen_at": "2026-12-04T19:41:01.926368",
-      "last_seen_at": "2026-12-23T20:32:33.839472"
+      "last_seen_at": "2026-12-24T20:36:32.254897"
     },
     {
       "id": 1192801,
@@ -4869,7 +5006,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1192197,
@@ -4931,7 +5068,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:35:11.880382",
-      "last_seen_at": "2026-12-23T19:25:21.405976"
+      "last_seen_at": "2026-12-24T19:27:19.213188"
     },
     {
       "id": 1190803,
@@ -4985,7 +5122,7 @@
       "skills": [],
       "posted_at": "2026-12-03T08:39:25",
       "first_seen_at": "2026-12-03T19:01:00.064291",
-      "last_seen_at": "2026-12-23T21:44:22.177900"
+      "last_seen_at": "2026-12-24T21:48:21.959212"
     },
     {
       "id": 1190799,
@@ -5042,7 +5179,7 @@
       "skills": [],
       "posted_at": "2026-12-03T08:39:25",
       "first_seen_at": "2026-12-03T19:01:00.064291",
-      "last_seen_at": "2026-12-23T21:44:22.177900"
+      "last_seen_at": "2026-12-24T21:48:21.959212"
     },
     {
       "id": 1187008,
@@ -5088,7 +5225,7 @@
       ],
       "posted_at": "2026-12-03T02:49:56",
       "first_seen_at": "2026-12-03T17:15:38.137083",
-      "last_seen_at": "2026-12-23T21:02:40.749652"
+      "last_seen_at": "2026-12-24T21:04:40.262406"
     },
     {
       "id": 1188586,
@@ -5139,7 +5276,7 @@
       "skills": [],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1188585,
@@ -5191,7 +5328,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1191515,
@@ -5240,7 +5377,7 @@
       "skills": [],
       "posted_at": "2026-12-02T08:20:28",
       "first_seen_at": "2026-12-03T20:00:10.911546",
-      "last_seen_at": "2026-12-23T22:34:30.233716"
+      "last_seen_at": "2026-12-24T22:36:49.366842"
     },
     {
       "id": 1190339,
@@ -5296,7 +5433,7 @@
       "skills": [],
       "posted_at": "2026-12-02T06:32:27",
       "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-23T21:02:22.736918"
+      "last_seen_at": "2026-12-24T20:30:43.221052"
     },
     {
       "id": 1186134,
@@ -5345,7 +5482,7 @@
       "skills": [],
       "posted_at": "2026-12-01T02:33:33",
       "first_seen_at": "2026-12-03T16:35:21.540612",
-      "last_seen_at": "2026-12-23T19:23:12.913147"
+      "last_seen_at": "2026-12-24T19:24:53.468911"
     },
     {
       "id": 1185821,
@@ -5402,7 +5539,7 @@
       "skills": [],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-23T19:19:42.839832"
+      "last_seen_at": "2026-12-24T19:21:40.460756"
     },
     {
       "id": 1183313,
@@ -5457,7 +5594,7 @@
       "skills": [],
       "posted_at": "2026-11-30T09:23:00",
       "first_seen_at": "2026-11-30T22:03:31.869582",
-      "last_seen_at": "2026-12-23T21:44:22.177900"
+      "last_seen_at": "2026-12-24T21:48:21.959212"
     },
     {
       "id": 1178669,
@@ -5511,7 +5648,7 @@
       "skills": [],
       "posted_at": "2026-11-27T16:56:58",
       "first_seen_at": "2026-11-27T21:26:59.007807",
-      "last_seen_at": "2026-12-23T19:12:21.800383"
+      "last_seen_at": "2026-12-24T19:11:20.137208"
     },
     {
       "id": 1178670,
@@ -5564,102 +5701,7 @@
       "skills": [],
       "posted_at": "2026-11-27T14:58:53",
       "first_seen_at": "2026-11-27T21:26:59.007807",
-      "last_seen_at": "2026-12-23T19:12:21.800383"
-    },
-    {
-      "id": 1173620,
-      "title": "项目投资B岗（空天信息方向）",
-      "company": "雄安科学园发展集团有限公司",
-      "brand": "雄安科学园发展集团",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=228779817451917025",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "金融",
-      "subcategory": "投融资",
-      "category_l3": "投资经理",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [
-        "遥感科学与技术",
-        "航空航天类",
-        "航空航天工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "航空航天、电子通信、遥感等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "空天信息产业链"
-      ],
-      "posted_at": "2026-11-27T09:00:00",
-      "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
-    },
-    {
-      "id": 1173619,
-      "title": "项目投资A岗（人工智能方向）",
-      "company": "雄安科学园发展集团有限公司",
-      "brand": "雄安科学园发展集团",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=228779830286487268",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "金融",
-      "subcategory": "投融资",
-      "category_l3": "投资经理",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [
-        "电子信息类",
-        "人工智能",
-        "计算机类"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "人工智能、计算机、电子信息等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "AI技术栈与产业生态",
-        "技术理解力与商业嗅觉"
-      ],
-      "posted_at": "2026-11-27T09:00:00",
-      "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T19:11:20.137208"
     },
     {
       "id": 1180660,
@@ -5711,7 +5753,7 @@
       "skills": [],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1176138,
@@ -5766,7 +5808,7 @@
       "skills": [],
       "posted_at": "2026-11-26T12:07:37",
       "first_seen_at": "2026-11-26T22:24:02.247661",
-      "last_seen_at": "2026-12-23T21:00:44.809497"
+      "last_seen_at": "2026-12-24T21:02:45.549330"
     },
     {
       "id": 1176139,
@@ -5820,7 +5862,7 @@
       "skills": [],
       "posted_at": "2026-11-26T11:44:05",
       "first_seen_at": "2026-11-26T22:24:02.247661",
-      "last_seen_at": "2026-12-23T21:00:44.809497"
+      "last_seen_at": "2026-12-24T21:02:45.549330"
     },
     {
       "id": 1175281,
@@ -5877,7 +5919,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T20:36:07.080891",
-      "last_seen_at": "2026-12-23T19:24:58.531426"
+      "last_seen_at": "2026-12-24T19:26:47.739082"
     },
     {
       "id": 1175244,
@@ -5934,528 +5976,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T20:35:21.611962",
-      "last_seen_at": "2026-12-23T19:21:41.571843"
-    },
-    {
-      "id": 1173561,
-      "title": "项目评审岗",
-      "company": "中国环球租赁有限公司",
-      "brand": "中国环球租赁",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Lf9TSnLKvs3aKhqQeqj1G.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228762866658840259",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "金融",
-      "subcategory": "中后台",
-      "category_l3": "风控",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "金融学类",
-        "金融学",
-        "会计学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "硕士研究生及以上学历，金融、经济、财务、会计等相关专业，中共党员优先",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-26T00:00:00",
-      "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
-    },
-    {
-      "id": 1173282,
-      "title": "投资者关系专员",
-      "company": "苏纳",
-      "brand": "苏纳",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/30I3k5RjrYI2g6JszMST5B.jpg",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://suna-opto.zhiye.com/campus/detail?jobAdId=7f18f514-9dc5-4358-acdd-45ae4c5bf838",
-      "status": "open",
-      "cities": [
-        "苏州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "苏州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "金融",
-      "subcategory": "投融资",
-      "category_l3": "投资者关系/证券事务代表",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [
-        "金融学类",
-        "金融学",
-        "法律英语"
-      ],
-      "graduation_requirement": "学历院校：硕士及以上学历，985/211院校优先，国内外优秀院校毕业生；",
-      "major_requirement": "专业背景：金融、法律及相关专业，具备理工科背景、对科技行业有浓厚兴趣的复合型人才同样欢迎；",
-      "major_status": "required",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 8000,
-      "salary_max": 14000,
-      "skills": [
-        "科技行业政策、产业链动态及资本市场运作逻辑",
-        "商务社交能力"
-      ],
-      "posted_at": "2026-11-25T16:26:49",
-      "first_seen_at": "2026-11-25T22:39:28.411113",
-      "last_seen_at": "2026-12-23T22:29:01.654440"
-    },
-    {
-      "id": 1170472,
-      "title": "投资管理",
-      "company": "中信重工机械股份有限公司",
-      "brand": "中信重工机械",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3lPTsZaEMdn4dX1JI3UZ47m.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=228633723015270114",
-      "status": "open",
-      "cities": [
-        "洛阳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "洛阳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "金融",
-      "subcategory": "投融资",
-      "category_l3": "投资经理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "管理科学与工程类"
-      ],
-      "graduation_requirement": "本科及以上学历（2025届、2026届毕业生），经济类、管理类、财会类等相关专业；",
-      "major_requirement": "本科及以上学历（2025届、2026届毕业生），经济类、管理类、财会类等相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "unlimited",
-      "experience_requirement": "经验不限",
-      "graduation_years": [
-        2025,
-        2026
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 5000,
-      "salary_max": 8000,
-      "skills": [
-        "大学英语四级(CET4)考试（成绩在425分及以上）",
-        "Office等办公软件"
-      ],
-      "posted_at": "2026-11-25T14:30:41",
-      "first_seen_at": "2026-11-25T19:00:17.252539",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
-    },
-    {
-      "id": 1173079,
-      "title": "人保寿险-河南分公司-综合类-综合内勤岗-2027届校招（开封法律合规部）(J81024)",
-      "company": "人保寿险-河南分公司",
-      "brand": "人保寿险-河南分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://picc.zhiye.com/campus/detail?jobAdId=1d73d557-3a69-4962-82f6-2cce09359044",
-      "status": "open",
-      "cities": [
-        "开封"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "开封"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "金融",
-      "subcategory": "中后台",
-      "category_l3": "合规稽查",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "法律英语"
-      ],
-      "graduation_requirement": "人保寿险-河南分公司-综合类-综合内勤岗-2027届校招（开封法律合规部）(J81024)",
-      "major_requirement": "大学本科及以上学历，专业不限，法律相关专业优先；",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "各类办公软件"
-      ],
-      "posted_at": "2026-11-25T11:22:06",
-      "first_seen_at": "2026-11-25T21:53:37.951273",
-      "last_seen_at": "2026-12-23T21:44:22.177900"
-    },
-    {
-      "id": 1173159,
-      "title": "产险水险核保方向 | 2027雏鹰管培生(J22552)",
-      "company": "阳光财产保险股份有限公司",
-      "brand": "阳光财产保险",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4t75BS3V1CXT494qUK3dLxp5.png",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://sinosigcampus.zhiye.com/campus/detail?jobAdId=a16a95e7-6899-4649-9e02-18b907d86a96",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "金融",
-      "subcategory": "保险",
-      "category_l3": null,
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "金融学类",
-        "保险学",
-        "统计学类",
-        "安全工程"
-      ],
-      "graduation_requirement": "产险水险核保方向 | 2027雏鹰管培生(J22552)",
-      "major_requirement": "硕士研究生及以上学历，金融、保险、统计、安全工程等相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "数据分析能力",
-        "Excel（数据透视、函数）",
-        "PPT",
-        "Word",
-        "文字表达能力",
-        "报告撰写能力",
-        "AI（Work Buddy等）工具"
-      ],
-      "posted_at": "2026-11-25T10:33:15",
-      "first_seen_at": "2026-11-25T22:02:54.338496",
-      "last_seen_at": "2026-12-23T22:24:50.858681"
-    },
-    {
-      "id": 1171062,
-      "title": "产险水险核保方向 | 2027雏鹰管培生(J22552)",
-      "company": "阳光财产保险股份有限公司",
-      "brand": "阳光财产保险",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4t75BS3V1CXT494qUK3dLxp5.png",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://sunzhaopin.sinosig.com/campus/detail?jobAdId=a16a95e7-6899-4649-9e02-18b907d86a96",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "金融",
-      "subcategory": "保险",
-      "category_l3": null,
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "金融学类",
-        "保险学",
-        "统计学类",
-        "安全工程"
-      ],
-      "graduation_requirement": "产险水险核保方向 | 2027雏鹰管培生(J22552)",
-      "major_requirement": "硕士研究生及以上学历，金融、保险、统计、安全工程等相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "数据分析能力",
-        "Excel（数据透视、函数）",
-        "PPT",
-        "Word",
-        "文字表达能力与报告撰写能力",
-        "AI（Work Buddy等）工具"
-      ],
-      "posted_at": "2026-11-25T10:33:15",
-      "first_seen_at": "2026-11-25T19:14:06.111337",
-      "last_seen_at": "2026-12-23T19:05:55.449135"
-    },
-    {
-      "id": 1173492,
-      "title": "量化风险管理岗(J10082)",
-      "company": "中建投信托股份有限公司",
-      "brand": "中建投信托",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/BS3RTxktIe39n46N1HcWcW.png",
-      "company_tags": [],
-      "url": "https://jictrust.zhiye.com/zpdetail/561327033",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "金融",
-      "subcategory": "中后台",
-      "category_l3": "风控",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "金融工程",
-        "金融科技",
-        "数学类",
-        "统计学类",
-        "计算机类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "硕士研究生及以上学历，金融工程、金融科技、数量经济、数学、统计、计算机或其他理工科等相关专业，具备扎实的数理功底，在校期间成绩优异",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "数理功底",
-        "编程",
-        "数据分析能力",
-        "C++、Python、MATLAB等一种或多种编程语言",
-        "风险计量模型开发"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T23:17:48.086085",
-      "last_seen_at": "2026-12-23T20:49:16.076612"
-    },
-    {
-      "id": 1173491,
-      "title": "内控管理岗(J10083)",
-      "company": "中建投信托股份有限公司",
-      "brand": "中建投信托",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/BS3RTxktIe39n46N1HcWcW.png",
-      "company_tags": [],
-      "url": "https://jictrust.zhiye.com/zpdetail/561327035",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "金融",
-      "subcategory": "中后台",
-      "category_l3": "合规稽查",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "金融学类",
-        "法学",
-        "法律英语",
-        "管理科学与工程类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "硕士研究生及以上学历，法律、经济、金融、管理等相关专业，在校期间成绩优异",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T23:17:48.086085",
-      "last_seen_at": "2026-12-23T20:49:16.076612"
-    },
-    {
-      "id": 1171736,
-      "title": "经济分析师",
-      "company": "中国金融信息中心（上海）有限公司",
-      "brand": "中国金融信息中心",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=986b3bdc-b893-4950-9237-6e3e0dbcce05",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "金融",
-      "subcategory": "投融资",
-      "category_l3": "行业研究",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "数字经济",
-        "金融学类",
-        "应用统计学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "专业要求\n应用经济学（0202）\n金融（0251）\n应用统计（0252）\n数字经济（0258）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "调研分析与文字综合能力",
-        "大学英语六级425分及以上",
-        "雅思6分及以上",
-        "托福85分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:01:33.732781"
+      "last_seen_at": "2026-12-24T19:23:41.489690"
     }
   ]
 }
