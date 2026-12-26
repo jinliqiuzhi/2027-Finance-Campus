@@ -1,8 +1,8 @@
 # 2027 金融银行保险校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的金融银行保险方向的校招岗位（含银行、保险、投融资与金融中后台岗位），兼顾 2026 届春招补录与 2027 届校招，共 **103** 个，每天自动更新。
+最近 30 天企业官网新发布的金融银行保险方向的校招岗位（含银行、保险、投融资与金融中后台岗位），兼顾 2026 届春招补录与 2027 届校招，共 **101** 个，每天自动更新。
 
-最近更新：**2026-12-25**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-26**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>103</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/finance.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_finance_campus">锦鲤求职 · 金融银行保险校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>101</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/finance.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_finance_campus">锦鲤求职 · 金融银行保险校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/finance.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_finance_campus">
@@ -30,15 +30,18 @@
 
 ## 目录
 
-- [保险](#保险)（46）
-- [投融资](#投融资)（30）
+- [保险](#保险)（44）
+- [投融资](#投融资)（29）
 - [中后台](#中后台)（19）
-- [银行](#银行)（8）
+- [银行](#银行)（9）
 
 ## 保险
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **阳光保险** | **[理赔服务部.理赔作业中心.车物重案团队.查勘定损岗(J22648)](https://jinliqiuzhi.com/jobs/1225364.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9)** | 商丘 | 2026-12-25 | — |
+| ↳ | **[理赔服务部.理赔作业中心.车物重案团队.查勘定损岗(J22645)](https://jinliqiuzhi.com/jobs/1225365.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9)** | 洛阳 | 2026-12-25 | — |
+| **工银安盛人寿保险** | **[辽宁-培训生-培训生](https://jinliqiuzhi.com/jobs/1226533.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9)** | 沈阳 | 2026-12-25 | — |
 | **人保寿险甘肃分公司** | **[人保寿险-甘肃分公司-综合类-基础管理岗-2027届校招（陇南）(J81184)](https://jinliqiuzhi.com/jobs/1225075.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9)** | 陇南 | 2026-12-24 | — |
 | **中国人保** | **[人保寿险-甘肃分公司-综合类-基础管理岗-2027届校招（天水）(J81183)](https://jinliqiuzhi.com/jobs/1225076.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9)** | 天水 | 2026-12-24 | — |
 | **人保寿险甘肃分公司** | **[人保寿险-甘肃分公司-综合类-基础管理岗-2027届校招（兰州）(J81182)](https://jinliqiuzhi.com/jobs/1225077.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9)** | 兰州 | 2026-12-24 | — |
@@ -75,27 +78,22 @@
 | **中华联合财产保险股份有限公司湖州中心支公司** | **[浙江分公司-湖州中支人伤法务岗](https://jinliqiuzhi.com/jobs/1188586.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9)** | 湖州 | 2026-12-03 | — |
 | ↳ | **[浙江分公司-湖州中支车物理赔岗](https://jinliqiuzhi.com/jobs/1188585.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9)** | 湖州 | 2026-12-03 | — |
 | **天职国际** | **[精算咨询顾问—【2027届秋招-深圳】(J11768)](https://jinliqiuzhi.com/jobs/1191515.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9)** | 深圳 | 2026-12-02 | — |
-| **中国平安** | **[2027平安健康险管培生](https://jinliqiuzhi.com/jobs/1190339.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9)** | 太原 | 2026-12-02 | — |
 | **新华人寿保险股份有限公司江西分公司** | **[组训岗](https://jinliqiuzhi.com/jobs/1186134.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9)** | 九江 | 2026-12-01 | — |
 | **人保财险广东分公司** | **[人保财险-广东分公司-综合类-管培生（理赔方向）-2027届校招（肇庆）(J81010)](https://jinliqiuzhi.com/jobs/1183313.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9)** | 肇庆 | 2026-11-30 | — |
 | **太保财险** | **[山东-（团客）商健理赔作业岗（2027）](https://jinliqiuzhi.com/jobs/1178669.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9)** | 济南 | 2026-11-28 | — |
 | ↳ | **[山东日照-车险查勘岗（2027）](https://jinliqiuzhi.com/jobs/1178670.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9)** | 日照 | 2026-11-27 | — |
 | **中国平安财产保险股份有限公司莆田中心支公司** | **[2027届福建分公司理赔管培生](https://jinliqiuzhi.com/jobs/1180660.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9)** | — | 2026-11-27 | — |
-| **中华联合财产保险** | **[总公司-理赔运营分中心（西安）-在线理赔岗-2027届校招(J15534)](https://jinliqiuzhi.com/jobs/1176138.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9)** | 西安 | 2026-11-26 | — |
-| ↳ | **[总公司-理赔运营分中心（济南）-车物指导岗-2027届校招(J15533)](https://jinliqiuzhi.com/jobs/1176139.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9)** | 济南 | 2026-11-26 | — |
-| **国家电投集团保险经纪** | **[区域服务岗](https://jinliqiuzhi.com/jobs/1175281.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9)** | 北京 | 2026-11-26 | — |
-| ↳ | **[区域服务岗](https://jinliqiuzhi.com/jobs/1175244.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%BF%9D%E9%99%A9)** | 北京 | 2026-11-26 | — |
 
 ## 投融资
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **中国平安** | **[另类投资岗](https://jinliqiuzhi.com/jobs/1226558.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84)** | 上海 | 2026-12-25 | — |
 | **齐心集团** | **[战略管培生](https://jinliqiuzhi.com/jobs/1224917.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84)** | 深圳 | 2026-12-24 | — |
 | **万兴科技** | **[证券事务专员](https://jinliqiuzhi.com/jobs/1219451.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84)** | 深圳 | 2026-12-21 | — |
 | **北京石晶光电科技** | **[战略发展岗](https://jinliqiuzhi.com/jobs/1217367.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84)** | — | 2026-12-21 | — |
 | **建龙钢铁控股** | **[融资管理师](https://jinliqiuzhi.com/jobs/1218226.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84)** | 北京 | 2026-12-21 | — |
-| **中国环球租赁** | **[产业协同岗（供应链金融）](https://jinliqiuzhi.com/jobs/1218833.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84)** | 北京 | 2026-12-21 | — |
-| ↳ | **[投资经理岗](https://jinliqiuzhi.com/jobs/1218831.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84)** | 北京 | 2026-12-21 | — |
+| **中国环球租赁** | **[投资经理岗](https://jinliqiuzhi.com/jobs/1218831.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84)** | 北京 | 2026-12-21 | — |
 | **中国中材海外科技发展** | **[投资助理](https://jinliqiuzhi.com/jobs/1213171.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84)** | 北京 | 2026-12-17 | — |
 | **民生人寿保险** | **[2027级管理培训生（战略类）](https://jinliqiuzhi.com/jobs/1212219.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84)** | 上海 | 2026-12-16 | — |
 | ↳ | **[2027级管理培训生（投资类）](https://jinliqiuzhi.com/jobs/1212218.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84)** | 上海 | 2026-12-16 | — |
@@ -104,8 +102,7 @@
 | ↳ | **[【校招】股权投资事业部（产业基金）投资分析助理](https://jinliqiuzhi.com/jobs/1211461.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84)** | 北京 | 2026-12-16 | — |
 | ↳ | **[【校招】科创孵化事业部（智源创投）投资分析助理](https://jinliqiuzhi.com/jobs/1211425.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84)** | 北京 | 2026-12-16 | — |
 | ↳ | **[【校招】资产投资事业部（清能基金）投资分析助理](https://jinliqiuzhi.com/jobs/1211424.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84)** | 北京 | 2026-12-16 | — |
-| **深圳市高新投集团** | **[融资担保客户经理](https://jinliqiuzhi.com/jobs/1210196.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84)** | 深圳 | 2026-12-14 | — |
-| ↳ | **[入站博士后](https://jinliqiuzhi.com/jobs/1210195.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84)** | 深圳 | 2026-12-14 | — |
+| **深圳市高新投集团** | **[入站博士后](https://jinliqiuzhi.com/jobs/1210195.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84)** | 深圳 | 2026-12-14 | — |
 | **恒生电子** | **[投资分析师(J10382)](https://jinliqiuzhi.com/jobs/1204321.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84)** | 杭州 | 2026-12-11 | — |
 | **温州港集团** | **[资产管理](https://jinliqiuzhi.com/jobs/1205324.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84)** | 温州 | 2026-12-11 | — |
 | **星尘智能** | **[投融资经理助理（2027届）](https://jinliqiuzhi.com/jobs/1203076.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84)** | — | 2026-12-10 | — |
@@ -125,11 +122,11 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
-| **中国环球租赁** | **[运营支持岗（供应链金融）](https://jinliqiuzhi.com/jobs/1218834.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 北京 | 2026-12-21 | — |
 | **中国平安** | **[风控校招生（模型方向）](https://jinliqiuzhi.com/jobs/1216350.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 上海 | 2026-12-18 | — |
 | **民生人寿保险** | **[2027级管理培训生（风险合规类）](https://jinliqiuzhi.com/jobs/1212223.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 上海 | 2026-12-16 | — |
 | **泰康** | **[人寿-重庆分公司-反洗钱（2027校招）(J91329)](https://jinliqiuzhi.com/jobs/1210601.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 重庆 | 2026-12-15 | — |
 | **浙江泰隆商业银行总行** | **[单证审核岗（校招）(J12953)](https://jinliqiuzhi.com/jobs/1209008.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 台州 | 2026-12-15 | — |
+| **创元期货股份有限公司太仓分公司** | **[客户服务综合岗](https://jinliqiuzhi.com/jobs/1207923.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 苏州 | 2026-12-14 | — |
 | **中国平安** | **[权益及衍生品风险管理岗](https://jinliqiuzhi.com/jobs/1207743.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 深圳 | 2026-12-14 | — |
 | **阳光资产管理** | **[资管金融市场部渠道管理岗 ｜ 2027届(J22600)](https://jinliqiuzhi.com/jobs/1202327.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 北京 | 2026-12-10 | — |
 | ↳ | **[资管风险管理部风险评估岗 ｜ 2027届(J22598)](https://jinliqiuzhi.com/jobs/1202329.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 北京 | 2026-12-10 | — |
@@ -149,6 +146,7 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **兴业银行** | **[运营支持类-2027校园招聘](https://jinliqiuzhi.com/jobs/1226129.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E9%93%B6%E8%A1%8C)** | 济南 | 2026-12-25 | — |
 | **华润** | **[江门分行个贷业务团队长](https://jinliqiuzhi.com/jobs/1221647.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E9%93%B6%E8%A1%8C)** | 江门 | 2026-12-23 | — |
 | **汇丰控股** | **[Corporate Banking Graduate](https://jinliqiuzhi.com/jobs/1220261.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E9%93%B6%E8%A1%8C)** | 北京、深圳、上海 | 2026-12-22 | — |
 | **广东华兴银行广州分行** | **[金融业务培训生（广州分行）-2027](https://jinliqiuzhi.com/jobs/1203838.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_campus&utm_content=%E9%93%B6%E8%A1%8C)** | 广州 | 2026-12-11 | — |
