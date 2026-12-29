@@ -1,7 +1,347 @@
 {
-  "updated": "2026-12-28",
-  "from": "2026-11-29",
+  "updated": "2026-12-29",
+  "from": "2026-11-30",
   "jobs": [
+    {
+      "id": 1227700,
+      "title": "山东淄博-农险团队专员（2027）",
+      "company": "产险山东分公司",
+      "brand": "产险山东分公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1JA8JM32y2YwcCImX5hSVY.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/cpicproperty/172531#/job/a901b64e-749d-4c47-bc2e-3e55d924fd39",
+      "status": "open",
+      "cities": [
+        "淄博"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "淄博"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "经济学"
+      ],
+      "graduation_requirement": "山东淄博-农险团队专员（2027）",
+      "major_requirement": "本科及以上学历，侧重农险承保、理赔相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "驾驶证",
+        "驾驶车辆"
+      ],
+      "posted_at": "2026-12-28T08:45:28",
+      "first_seen_at": "2026-12-28T19:26:07.677251",
+      "last_seen_at": "2026-12-28T19:27:27.723285"
+    },
+    {
+      "id": 1228951,
+      "title": "人保寿险-湖南分公司-安乡县支公司-组训岗-2027届校招(J81198)",
+      "company": "人保寿险-湖南分公司-安乡县支公司",
+      "brand": "人保寿险-湖南分公司-安乡县支公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/132bmk19tfTn2RTkWl35Xo0j.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://picc.zhiye.com/campus/detail?jobAdId=4ee5f7d5-fd81-40f4-9690-e5bf0bd627eb",
+      "status": "open",
+      "cities": [
+        "常德"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "常德"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "保险学",
+        "教育学",
+        "工商管理",
+        "市场营销"
+      ],
+      "graduation_requirement": "人保寿险-湖南分公司-安乡县支公司-组训岗-2027届校招(J81198)",
+      "major_requirement": "市场营销、金融、保险、工商管理、教育学等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-28T07:35:46",
+      "first_seen_at": "2026-12-28T21:44:21.905557",
+      "last_seen_at": "2026-12-28T21:45:24.359385"
+    },
+    {
+      "id": 1228953,
+      "title": "人保寿险-湖南分公司-岳阳中心支公司-政企服务部/新军发展部基础管理岗-2027届校招(J81197)",
+      "company": "人保寿险-湖南分公司-岳阳中心支公司",
+      "brand": "人保寿险-湖南分公司-岳阳中心支公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/132bmk19tfTn2RTkWl35Xo0j.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://picc.zhiye.com/campus/detail?jobAdId=7ac69a4b-2b51-4b4b-a3fa-437f69d3ac00",
+      "status": "open",
+      "cities": [
+        "岳阳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "岳阳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "管理学",
+        "管理科学与工程类"
+      ],
+      "graduation_requirement": "人保寿险-湖南分公司-岳阳中心支公司-政企服务部/新军发展部基础管理岗-2027届校招(J81197)",
+      "major_requirement": "金融保险类，管理类、经济类等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-28T07:25:17",
+      "first_seen_at": "2026-12-28T21:44:21.905557",
+      "last_seen_at": "2026-12-28T21:45:13.752796"
+    },
+    {
+      "id": 1228343,
+      "title": "证券事务管培生(J34681)",
+      "company": "南山控股",
+      "brand": "南山控股",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3qTxaf1UpH3r4nifvD3267OW.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://cndi.zhiye.com/campus/detail?jobAdId=c4e84fac-2629-4cb9-a41b-ffee394b5277",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "金融",
+      "subcategory": "投融资",
+      "category_l3": "投资者关系/证券事务代表",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "经济学",
+        "金融学",
+        "法学",
+        "工商管理",
+        "会计学",
+        "财务管理"
+      ],
+      "graduation_requirement": "应届毕业生或毕业1年内未落实工作单位毕业生，境内院校须取得毕业证、学位证，国（境）外学历须取得教育部留学服务中心学历学位认证书",
+      "major_requirement": "法学、会计学、财务管理、金融学、经济学、工商管理等专业。",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "大学英语六级及以上，或雅思6.5分、托福90分及以上同等英语水平",
+        "《公司法》《证券法》《上市公司信息披露管理办法》及证券交易所上市规则等资本市场基础法规",
+        "法规检索",
+        "信息核对",
+        "公告及汇报文稿撰写",
+        "基础分析能力",
+        "文字功底",
+        "Office",
+        "常用数据分析工具",
+        "AI及数字化工具辅助法规检索、文档整理、数据分析",
+        "沟通协调与跨部门协同能力"
+      ],
+      "posted_at": "2026-12-28T07:02:08",
+      "first_seen_at": "2026-12-28T20:42:47.955281",
+      "last_seen_at": "2026-12-28T20:45:49.707064"
+    },
+    {
+      "id": 1227342,
+      "title": "理赔服务部.理赔作业中心.车物重案团队.查勘定损岗(J22649)",
+      "company": "阳光保险",
+      "brand": "阳光保险",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4t75BS3V1CXT494qUK3dLxp5.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://sunzhaopin.sinosig.com/campus/detail?jobAdId=a93b3f00-a10a-4491-8529-733a7d79555c",
+      "status": "open",
+      "cities": [
+        "开封"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "开封"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": "保险理赔",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "汽车服务工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "第一学历大专（汽车、医药专业）及以上或最高学历本科及以上",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-28T02:03:54",
+      "first_seen_at": "2026-12-28T19:09:08.670145",
+      "last_seen_at": "2026-12-28T19:10:14.578103"
+    },
+    {
+      "id": 1228698,
+      "title": "雏鹰管培生（非销售岗）",
+      "company": "阳光人寿保险股份有限公司海南分公司",
+      "brand": "阳光人寿保险股份有限公司海南分公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4t75BS3V1CXT494qUK3dLxp5.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=233424452799433428",
+      "status": "open",
+      "cities": [
+        "海口"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "海南",
+          "city": "海口"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027年应届生，本科及以上学历；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "办公软件"
+      ],
+      "posted_at": "2026-12-27T16:00:00",
+      "first_seen_at": "2026-12-28T20:58:36.149212",
+      "last_seen_at": "2026-12-28T21:04:18.181708"
+    },
     {
       "id": 1225364,
       "title": "理赔服务部.理赔作业中心.车物重案团队.查勘定损岗(J22648)",
@@ -52,7 +392,7 @@
       "skills": [],
       "posted_at": "2026-12-25T08:46:48",
       "first_seen_at": "2026-12-25T19:05:09.045438",
-      "last_seen_at": "2026-12-27T19:06:52.281373"
+      "last_seen_at": "2026-12-28T19:09:08.670145"
     },
     {
       "id": 1225365,
@@ -104,7 +444,7 @@
       "skills": [],
       "posted_at": "2026-12-25T07:10:29",
       "first_seen_at": "2026-12-25T19:05:09.045438",
-      "last_seen_at": "2026-12-27T19:06:52.281373"
+      "last_seen_at": "2026-12-28T19:09:08.670145"
     },
     {
       "id": 1226558,
@@ -157,7 +497,7 @@
       "skills": [],
       "posted_at": "2026-12-25T02:56:20",
       "first_seen_at": "2026-12-25T21:04:24.298670",
-      "last_seen_at": "2026-12-27T20:25:17.818598"
+      "last_seen_at": "2026-12-28T20:23:17.894766"
     },
     {
       "id": 1226533,
@@ -212,7 +552,7 @@
       ],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T21:00:57.102181",
-      "last_seen_at": "2026-12-27T19:51:16.808383"
+      "last_seen_at": "2026-12-28T21:08:23.133006"
     },
     {
       "id": 1226129,
@@ -271,14 +611,14 @@
       "skills": [],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T20:34:22.735518",
-      "last_seen_at": "2026-12-27T20:38:22.813588"
+      "last_seen_at": "2026-12-28T20:38:41.440775"
     },
     {
       "id": 1224917,
       "title": "战略管培生",
       "company": "齐心集团",
       "brand": "齐心集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2uLKiBuVuE1yNW6d2zdIlT.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PygUs3dp8082JCQeL1aAk6e.png",
       "company_tags": [
         "listed"
       ],
@@ -332,14 +672,14 @@
       ],
       "posted_at": "2026-12-24T03:46:30",
       "first_seen_at": "2026-12-24T21:04:43.808045",
-      "last_seen_at": "2026-12-27T20:23:14.499812"
+      "last_seen_at": "2026-12-28T20:50:44.944196"
     },
     {
       "id": 1225075,
       "title": "人保寿险-甘肃分公司-综合类-基础管理岗-2027届校招（陇南）(J81184)",
       "company": "人保寿险甘肃分公司",
       "brand": "人保寿险甘肃分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/132bmk19tfTn2RTkWl35Xo0j.png",
       "company_tags": [
         "soe",
         "listed"
@@ -392,14 +732,14 @@
       ],
       "posted_at": "2026-12-24T03:17:24",
       "first_seen_at": "2026-12-24T21:48:21.959212",
-      "last_seen_at": "2026-12-27T21:36:22.308271"
+      "last_seen_at": "2026-12-28T21:44:21.905557"
     },
     {
       "id": 1225076,
       "title": "人保寿险-甘肃分公司-综合类-基础管理岗-2027届校招（天水）(J81183)",
       "company": "中国人保",
       "brand": "中国人保",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/132bmk19tfTn2RTkWl35Xo0j.png",
       "company_tags": [
         "soe",
         "listed"
@@ -452,14 +792,14 @@
       ],
       "posted_at": "2026-12-24T03:16:56",
       "first_seen_at": "2026-12-24T21:48:21.959212",
-      "last_seen_at": "2026-12-27T21:36:22.308271"
+      "last_seen_at": "2026-12-28T21:44:21.905557"
     },
     {
       "id": 1225077,
       "title": "人保寿险-甘肃分公司-综合类-基础管理岗-2027届校招（兰州）(J81182)",
       "company": "人保寿险甘肃分公司",
       "brand": "人保寿险甘肃分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/132bmk19tfTn2RTkWl35Xo0j.png",
       "company_tags": [
         "soe",
         "listed"
@@ -510,14 +850,14 @@
       ],
       "posted_at": "2026-12-24T03:16:28",
       "first_seen_at": "2026-12-24T21:48:21.959212",
-      "last_seen_at": "2026-12-27T21:36:22.308271"
+      "last_seen_at": "2026-12-28T21:44:21.905557"
     },
     {
       "id": 1225079,
       "title": "人保寿险-甘肃分公司-综合类-战略服务岗-2027届校招（省分本部）(J81179)",
       "company": "人保寿险甘肃省分公司",
       "brand": "人保寿险甘肃省分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/132bmk19tfTn2RTkWl35Xo0j.png",
       "company_tags": [
         "soe",
         "listed"
@@ -568,7 +908,7 @@
       ],
       "posted_at": "2026-12-24T03:04:30",
       "first_seen_at": "2026-12-24T21:48:21.959212",
-      "last_seen_at": "2026-12-27T21:36:22.308271"
+      "last_seen_at": "2026-12-28T21:44:21.905557"
     },
     {
       "id": 1221647,
@@ -618,7 +958,7 @@
       "skills": [],
       "posted_at": "2026-12-23T11:04:20",
       "first_seen_at": "2026-12-23T19:11:26.409429",
-      "last_seen_at": "2026-12-27T19:11:04.216602"
+      "last_seen_at": "2026-12-28T19:18:59.959390"
     },
     {
       "id": 1223103,
@@ -672,7 +1012,7 @@
       "skills": [],
       "posted_at": "2026-12-23T03:46:33",
       "first_seen_at": "2026-12-23T20:54:23.574397",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1223146,
@@ -727,59 +1067,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T21:02:27.283102",
-      "last_seen_at": "2026-12-27T19:51:16.808383"
-    },
-    {
-      "id": 1219678,
-      "title": "理赔服务部.理赔作业中心.车物重案团队.查勘定损岗(J22635)",
-      "company": "阳光保险",
-      "brand": "阳光保险",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4t75BS3V1CXT494qUK3dLxp5.png",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://sunzhaopin.sinosig.com/campus/detail?jobAdId=0ac39327-b388-4f85-9b21-524fa851d368",
-      "status": "open",
-      "cities": [
-        "信阳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "信阳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "金融",
-      "subcategory": "保险",
-      "category_l3": "保险理赔",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "汽车服务工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "第一学历大专（汽车、医药专业）及以上或最高学历本科及以上",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-22T06:33:42",
-      "first_seen_at": "2026-12-22T19:06:57.593284",
-      "last_seen_at": "2026-12-27T19:06:52.281373"
+      "last_seen_at": "2026-12-28T21:08:23.133006"
     },
     {
       "id": 1220261,
@@ -850,7 +1138,7 @@
       ],
       "posted_at": "2026-12-21T18:40:35",
       "first_seen_at": "2026-12-22T19:42:49.592362",
-      "last_seen_at": "2026-12-27T19:24:17.376881"
+      "last_seen_at": "2026-12-28T19:37:43.920005"
     },
     {
       "id": 1219451,
@@ -915,7 +1203,7 @@
       ],
       "posted_at": "2026-12-21T09:35:45",
       "first_seen_at": "2026-12-21T22:38:56.530950",
-      "last_seen_at": "2026-12-27T22:42:45.279131"
+      "last_seen_at": "2026-12-28T22:42:47.209445"
     },
     {
       "id": 1217367,
@@ -963,14 +1251,14 @@
       "skills": [],
       "posted_at": "2026-12-21T08:35:52",
       "first_seen_at": "2026-12-21T19:07:52.170362",
-      "last_seen_at": "2026-12-27T19:10:07.654361"
+      "last_seen_at": "2026-12-28T19:10:21.011622"
     },
     {
       "id": 1219309,
       "title": "人保寿险-广东分公司-新军条线-政企服务部/新军发展部部门管理岗-2027单独聘用（潮州市分公司）(J81112)",
       "company": "中国人保",
       "brand": "中国人保",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/132bmk19tfTn2RTkWl35Xo0j.png",
       "company_tags": [
         "soe",
         "listed"
@@ -1018,7 +1306,7 @@
       "skills": [],
       "posted_at": "2026-12-21T01:28:30",
       "first_seen_at": "2026-12-21T21:48:22.737758",
-      "last_seen_at": "2026-12-27T21:36:22.308271"
+      "last_seen_at": "2026-12-28T21:44:21.905557"
     },
     {
       "id": 1218226,
@@ -1080,7 +1368,117 @@
       ],
       "posted_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T19:59:51.881953",
-      "last_seen_at": "2026-12-27T19:54:24.849933"
+      "last_seen_at": "2026-12-28T20:00:19.402156"
+    },
+    {
+      "id": 1218834,
+      "title": "运营支持岗（供应链金融）",
+      "company": "中国环球租赁有限公司",
+      "brand": "中国环球租赁",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Lf9TSnLKvs3aKhqQeqj1G.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232373869472647307",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "金融产品经理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "经济学",
+        "金融学",
+        "计算机类",
+        "管理学"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "金融学、经济学、管理学、计算机相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-21T20:56:22.838487",
+      "last_seen_at": "2026-12-28T21:25:12.954925"
+    },
+    {
+      "id": 1218833,
+      "title": "产业协同岗（供应链金融）",
+      "company": "中国环球租赁有限公司",
+      "brand": "中国环球租赁",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Lf9TSnLKvs3aKhqQeqj1G.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232373922639644819",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "金融产品经理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "经济学",
+        "金融学",
+        "医学",
+        "管理学"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "金融学、经济学、管理学、医学相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "跨部门协作能力",
+        "商务沟通能力",
+        "客户需求调研",
+        "方案设计",
+        "汇报陈述"
+      ],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-21T20:56:22.838487",
+      "last_seen_at": "2026-12-28T21:25:14.949373"
     },
     {
       "id": 1218831,
@@ -1135,7 +1533,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1215220,
@@ -1188,7 +1586,7 @@
       "skills": [],
       "posted_at": "2026-12-18T05:42:39",
       "first_seen_at": "2026-12-18T19:10:16.922376",
-      "last_seen_at": "2026-12-27T19:53:45.247821"
+      "last_seen_at": "2026-12-28T19:26:07.677251"
     },
     {
       "id": 1216350,
@@ -1245,7 +1643,7 @@
       ],
       "posted_at": "2026-12-18T03:05:48",
       "first_seen_at": "2026-12-18T21:00:45.854684",
-      "last_seen_at": "2026-12-27T20:25:17.818598"
+      "last_seen_at": "2026-12-28T20:23:17.894766"
     },
     {
       "id": 1214066,
@@ -1292,7 +1690,7 @@
       "skills": [],
       "posted_at": "2026-12-17T02:22:17",
       "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1213171,
@@ -1344,7 +1742,7 @@
       ],
       "posted_at": "2026-12-17T00:37:30",
       "first_seen_at": "2026-12-17T19:05:48.169724",
-      "last_seen_at": "2026-12-27T19:08:08.044351"
+      "last_seen_at": "2026-12-28T19:08:18.022101"
     },
     {
       "id": 1212227,
@@ -1402,7 +1800,7 @@
       ],
       "posted_at": "2026-12-16T09:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1212224,
@@ -1465,7 +1863,7 @@
       ],
       "posted_at": "2026-12-16T09:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1212223,
@@ -1524,7 +1922,7 @@
       ],
       "posted_at": "2026-12-16T09:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1212219,
@@ -1585,7 +1983,7 @@
       ],
       "posted_at": "2026-12-16T09:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1212218,
@@ -1641,7 +2039,7 @@
       ],
       "posted_at": "2026-12-16T09:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1212207,
@@ -1692,14 +2090,14 @@
       ],
       "posted_at": "2026-12-16T06:19:41",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1212870,
       "title": "人保财险-贵州分公司-综合类-理赔方向-2027届校招（省二级集中平台）(J80623)",
       "company": "人保财险贵州分公司",
       "brand": "人保财险贵州分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/132bmk19tfTn2RTkWl35Xo0j.png",
       "company_tags": [
         "soe",
         "listed"
@@ -1755,7 +2153,7 @@
       ],
       "posted_at": "2026-12-16T03:43:10",
       "first_seen_at": "2026-12-16T21:38:19.916975",
-      "last_seen_at": "2026-12-27T21:36:22.308271"
+      "last_seen_at": "2026-12-28T21:44:21.905557"
     },
     {
       "id": 1211468,
@@ -1805,7 +2203,7 @@
       "skills": [],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:23:46.605437",
-      "last_seen_at": "2026-12-27T19:26:41.761742"
+      "last_seen_at": "2026-12-28T19:26:57.899257"
     },
     {
       "id": 1211467,
@@ -1869,7 +2267,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:23:46.605437",
-      "last_seen_at": "2026-12-27T19:26:41.761742"
+      "last_seen_at": "2026-12-28T19:26:57.899257"
     },
     {
       "id": 1211461,
@@ -1931,7 +2329,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:23:46.605437",
-      "last_seen_at": "2026-12-27T19:26:41.761742"
+      "last_seen_at": "2026-12-28T19:26:57.899257"
     },
     {
       "id": 1211425,
@@ -1981,7 +2379,7 @@
       "skills": [],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:21:29.408607",
-      "last_seen_at": "2026-12-27T19:23:32.651681"
+      "last_seen_at": "2026-12-28T19:23:44.087372"
     },
     {
       "id": 1211424,
@@ -2031,7 +2429,7 @@
       "skills": [],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:21:29.408607",
-      "last_seen_at": "2026-12-27T19:23:32.651681"
+      "last_seen_at": "2026-12-28T19:23:44.087372"
     },
     {
       "id": 1210457,
@@ -2097,7 +2495,7 @@
       ],
       "posted_at": "2026-12-15T07:16:04",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1210455,
@@ -2169,7 +2567,7 @@
       ],
       "posted_at": "2026-12-15T07:15:20",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1210456,
@@ -2234,7 +2632,7 @@
       ],
       "posted_at": "2026-12-15T07:13:32",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1210601,
@@ -2287,14 +2685,14 @@
       ],
       "posted_at": "2026-12-15T05:44:56",
       "first_seen_at": "2026-12-15T21:04:34.887481",
-      "last_seen_at": "2026-12-27T20:48:37.324911"
+      "last_seen_at": "2026-12-28T21:16:39.017080"
     },
     {
       "id": 1209008,
       "title": "单证审核岗（校招）(J12953)",
       "company": "浙江泰隆商业银行总行",
       "brand": "浙江泰隆商业银行总行",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3716C11nS03J3qQcj1WQRxj.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3f3K222MYxKU218XS23tvLD0.png",
       "company_tags": [],
       "url": "https://zjtlcb1.zhiye.com/campus/detail?jobAdId=c1072593-1f40-40c2-9a17-38c7054e63ef",
       "status": "open",
@@ -2341,7 +2739,7 @@
       ],
       "posted_at": "2026-12-15T03:57:11",
       "first_seen_at": "2026-12-15T19:21:04.194292",
-      "last_seen_at": "2026-12-27T19:23:49.490931"
+      "last_seen_at": "2026-12-28T19:53:28.352100"
     },
     {
       "id": 1210338,
@@ -2398,14 +2796,14 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1207923,
       "title": "客户服务综合岗",
       "company": "创元期货股份有限公司太仓分公司",
       "brand": "创元期货股份有限公司太仓分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44Innh2ObAfH5aIv34FOioA.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/20QpOO3UXLbe1kYtr33kSkXF.png",
       "company_tags": [
         "listed"
       ],
@@ -2453,7 +2851,7 @@
       ],
       "posted_at": "2026-12-14T10:27:12",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1207743,
@@ -2510,14 +2908,14 @@
       ],
       "posted_at": "2026-12-14T09:59:23",
       "first_seen_at": "2026-12-14T21:04:41.275400",
-      "last_seen_at": "2026-12-27T20:25:17.818598"
+      "last_seen_at": "2026-12-28T20:23:17.894766"
     },
     {
       "id": 1208267,
       "title": "人保寿险-安徽省分公司-宿州泗县-组训岗-2027届校招(J78740)",
       "company": "人保寿险-安徽省分公司",
       "brand": "人保寿险-安徽省分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/132bmk19tfTn2RTkWl35Xo0j.png",
       "company_tags": [
         "soe",
         "listed"
@@ -2562,7 +2960,7 @@
       "skills": [],
       "posted_at": "2026-12-14T01:06:43",
       "first_seen_at": "2026-12-14T21:44:20.592141",
-      "last_seen_at": "2026-12-27T21:36:22.308271"
+      "last_seen_at": "2026-12-28T21:44:21.905557"
     },
     {
       "id": 1210195,
@@ -2622,14 +3020,14 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-15T20:49:15.301342",
-      "last_seen_at": "2026-12-27T20:41:25.326817"
+      "last_seen_at": "2026-12-28T21:12:24.537169"
     },
     {
       "id": 1205745,
       "title": "人保寿险-黑龙江省分公司-综合类-鹤岗公司城区本部组训岗-2027届单独聘用(J81092)",
       "company": "人保寿险黑龙江省分公司",
       "brand": "人保寿险黑龙江省分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/132bmk19tfTn2RTkWl35Xo0j.png",
       "company_tags": [
         "soe",
         "listed"
@@ -2682,7 +3080,7 @@
       ],
       "posted_at": "2026-12-11T11:07:55",
       "first_seen_at": "2026-12-12T01:24:59.206073",
-      "last_seen_at": "2026-12-27T21:36:22.308271"
+      "last_seen_at": "2026-12-28T21:44:21.905557"
     },
     {
       "id": 1204321,
@@ -2737,7 +3135,7 @@
       ],
       "posted_at": "2026-12-11T03:16:44",
       "first_seen_at": "2026-12-11T19:37:32.257219",
-      "last_seen_at": "2026-12-27T19:04:22.364871"
+      "last_seen_at": "2026-12-28T19:07:27.476435"
     },
     {
       "id": 1203838,
@@ -2790,14 +3188,14 @@
       ],
       "posted_at": "2026-12-11T03:14:31",
       "first_seen_at": "2026-12-11T18:42:56.768382",
-      "last_seen_at": "2026-12-27T21:04:26.651587"
+      "last_seen_at": "2026-12-28T21:28:23.386355"
     },
     {
       "id": 1205324,
       "title": "资产管理",
       "company": "温州港集团有限公司",
       "brand": "温州港集团",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3meybR3WLjAE1uOPNB2Y5sOh.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230958260197262607",
       "status": "open",
@@ -2844,7 +3242,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1202324,
@@ -2895,7 +3293,7 @@
       "skills": [],
       "posted_at": "2026-12-10T09:37:37",
       "first_seen_at": "2026-12-10T20:21:58.562759",
-      "last_seen_at": "2026-12-27T19:06:52.281373"
+      "last_seen_at": "2026-12-28T19:09:08.670145"
     },
     {
       "id": 1203076,
@@ -2957,7 +3355,7 @@
       ],
       "posted_at": "2026-12-10T07:32:17",
       "first_seen_at": "2026-12-10T21:36:11.753907",
-      "last_seen_at": "2026-12-27T22:12:52.988941"
+      "last_seen_at": "2026-12-28T20:36:26.700073"
     },
     {
       "id": 1202327,
@@ -3017,7 +3415,7 @@
       ],
       "posted_at": "2026-12-10T05:56:55",
       "first_seen_at": "2026-12-10T20:21:58.562759",
-      "last_seen_at": "2026-12-27T19:06:52.281373"
+      "last_seen_at": "2026-12-28T19:09:08.670145"
     },
     {
       "id": 1202329,
@@ -3075,7 +3473,7 @@
       ],
       "posted_at": "2026-12-10T05:37:34",
       "first_seen_at": "2026-12-10T20:21:58.562759",
-      "last_seen_at": "2026-12-27T19:06:52.281373"
+      "last_seen_at": "2026-12-28T19:09:08.670145"
     },
     {
       "id": 1202646,
@@ -3127,14 +3525,14 @@
       ],
       "posted_at": "2026-12-10T05:00:00",
       "first_seen_at": "2026-12-10T20:52:19.757701",
-      "last_seen_at": "2026-12-27T20:33:15.066727"
+      "last_seen_at": "2026-12-28T20:59:13.660045"
     },
     {
       "id": 1205751,
       "title": "人保寿险公司-河北省分公司-综合类-组训岗-2027届校招（邯郸市中心支公司）(J81072)",
       "company": "中国人保",
       "brand": "中国人保",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/132bmk19tfTn2RTkWl35Xo0j.png",
       "company_tags": [
         "soe",
         "listed"
@@ -3189,14 +3587,14 @@
       ],
       "posted_at": "2026-12-10T01:41:31",
       "first_seen_at": "2026-12-12T01:24:59.206073",
-      "last_seen_at": "2026-12-27T21:36:22.308271"
+      "last_seen_at": "2026-12-28T21:44:21.905557"
     },
     {
       "id": 1205753,
       "title": "人保寿险公司-河北省分公司-综合类-组训岗-2027届校招（永清县支公司）(J81070)",
       "company": "中国人保",
       "brand": "中国人保",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/132bmk19tfTn2RTkWl35Xo0j.png",
       "company_tags": [
         "soe",
         "listed"
@@ -3250,7 +3648,7 @@
       ],
       "posted_at": "2026-12-10T01:40:08",
       "first_seen_at": "2026-12-12T01:24:59.206073",
-      "last_seen_at": "2026-12-27T21:36:22.308271"
+      "last_seen_at": "2026-12-28T21:44:21.905557"
     },
     {
       "id": 1200587,
@@ -3308,7 +3706,7 @@
       ],
       "posted_at": "2026-12-09T07:37:49",
       "first_seen_at": "2026-12-09T20:46:31.071722",
-      "last_seen_at": "2026-12-27T20:25:17.818598"
+      "last_seen_at": "2026-12-28T20:23:17.894766"
     },
     {
       "id": 1201168,
@@ -3363,7 +3761,7 @@
       "skills": [],
       "posted_at": "2026-12-09T06:12:55",
       "first_seen_at": "2026-12-09T21:32:07.613828",
-      "last_seen_at": "2026-12-27T20:48:37.324911"
+      "last_seen_at": "2026-12-28T21:16:39.017080"
     },
     {
       "id": 1201169,
@@ -3419,7 +3817,7 @@
       "skills": [],
       "posted_at": "2026-12-09T06:08:35",
       "first_seen_at": "2026-12-09T21:32:07.613828",
-      "last_seen_at": "2026-12-27T20:48:37.324911"
+      "last_seen_at": "2026-12-28T21:16:39.017080"
     },
     {
       "id": 1201313,
@@ -3468,7 +3866,7 @@
       "skills": [],
       "posted_at": "2026-12-09T02:23:18",
       "first_seen_at": "2026-12-09T21:55:17.613356",
-      "last_seen_at": "2026-12-27T21:52:50.776675"
+      "last_seen_at": "2026-12-28T22:02:29.209649"
     },
     {
       "id": 1200589,
@@ -3569,7 +3967,7 @@
       "skills": [],
       "posted_at": "2026-12-09T02:20:37",
       "first_seen_at": "2026-12-09T20:46:31.071722",
-      "last_seen_at": "2026-12-27T20:25:17.818598"
+      "last_seen_at": "2026-12-28T20:23:17.894766"
     },
     {
       "id": 1201922,
@@ -3641,7 +4039,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-10T19:26:25.518550",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1200911,
@@ -3694,7 +4092,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1198130,
@@ -3745,7 +4143,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1198094,
@@ -3818,7 +4216,7 @@
       "skills": [],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1198093,
@@ -3891,7 +4289,7 @@
       "skills": [],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1198092,
@@ -3964,7 +4362,7 @@
       "skills": [],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1198091,
@@ -4037,7 +4435,7 @@
       "skills": [],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1198090,
@@ -4110,7 +4508,7 @@
       "skills": [],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1198160,
@@ -4164,7 +4562,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1197413,
@@ -4221,7 +4619,7 @@
       ],
       "posted_at": "2026-12-07T05:44:35.585953",
       "first_seen_at": "2026-12-08T19:52:45.512116",
-      "last_seen_at": "2026-12-27T20:54:33.368516"
+      "last_seen_at": "2026-12-28T21:22:34.211029"
     },
     {
       "id": 1194670,
@@ -4286,7 +4684,7 @@
       ],
       "posted_at": "2026-12-07T00:41:43",
       "first_seen_at": "2026-12-07T19:26:19.096851",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1196671,
@@ -4339,7 +4737,7 @@
       "skills": [],
       "posted_at": "2026-12-07T00:39:48",
       "first_seen_at": "2026-12-08T19:18:05.309283",
-      "last_seen_at": "2026-12-27T20:48:37.324911"
+      "last_seen_at": "2026-12-28T21:16:39.017080"
     },
     {
       "id": 1197385,
@@ -4398,7 +4796,7 @@
       ],
       "posted_at": "2026-12-07T00:28:27",
       "first_seen_at": "2026-12-08T19:50:03.901165",
-      "last_seen_at": "2026-12-27T21:02:58.581996"
+      "last_seen_at": "2026-12-28T21:28:57.061894"
     },
     {
       "id": 1196050,
@@ -4449,7 +4847,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1195988,
@@ -4503,7 +4901,7 @@
       ],
       "posted_at": "2026-12-05T12:39:14",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1192694,
@@ -4555,7 +4953,7 @@
       ],
       "posted_at": "2026-12-04T08:40:00",
       "first_seen_at": "2026-12-04T20:25:42.773455",
-      "last_seen_at": "2026-12-27T20:48:37.324911"
+      "last_seen_at": "2026-12-28T21:16:39.017080"
     },
     {
       "id": 1192828,
@@ -4616,7 +5014,7 @@
       ],
       "posted_at": "2026-12-04T08:30:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1192752,
@@ -4697,7 +5095,7 @@
       ],
       "posted_at": "2026-12-04T08:14:58",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1192747,
@@ -4778,14 +5176,14 @@
       ],
       "posted_at": "2026-12-04T08:13:30",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1192060,
       "title": "结算业务岗业务主管",
       "company": "中铝财务有限责任公司",
       "brand": "中铝财务",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/rPeZW4cUC7D2CR8lm3vv90F.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1oPrbp3Ml6463nv9hn3T7Cag.ico",
       "company_tags": [
         "listed"
       ],
@@ -4833,14 +5231,14 @@
       ],
       "posted_at": "2026-12-04T02:23:42",
       "first_seen_at": "2026-12-04T19:26:16.574681",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1191853,
       "title": "结算业务岗业务主管",
       "company": "中铝财务有限责任公司",
       "brand": "中铝财务",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/rPeZW4cUC7D2CR8lm3vv90F.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1oPrbp3Ml6463nv9hn3T7Cag.ico",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=229939111635452764",
       "status": "open",
@@ -4886,14 +5284,14 @@
       ],
       "posted_at": "2026-12-04T02:23:42",
       "first_seen_at": "2026-12-04T19:11:33.465162",
-      "last_seen_at": "2026-12-27T19:11:53.771815"
+      "last_seen_at": "2026-12-28T19:11:59.837020"
     },
     {
       "id": 1191724,
       "title": "结算业务岗业务主管",
       "company": "中铝财务有限责任公司",
       "brand": "中铝财务",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/rPeZW4cUC7D2CR8lm3vv90F.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1oPrbp3Ml6463nv9hn3T7Cag.ico",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=229939111635452764",
       "status": "open",
@@ -4939,14 +5337,14 @@
       ],
       "posted_at": "2026-12-04T02:23:42",
       "first_seen_at": "2026-12-04T19:05:04.130304",
-      "last_seen_at": "2026-12-27T19:07:16.880977"
+      "last_seen_at": "2026-12-28T19:07:20.760731"
     },
     {
       "id": 1192059,
       "title": "外汇业务岗业务主管",
       "company": "中铝财务有限责任公司",
       "brand": "中铝财务",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/rPeZW4cUC7D2CR8lm3vv90F.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1oPrbp3Ml6463nv9hn3T7Cag.ico",
       "company_tags": [
         "listed"
       ],
@@ -4996,14 +5394,14 @@
       ],
       "posted_at": "2026-12-04T02:14:35",
       "first_seen_at": "2026-12-04T19:26:16.574681",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1191852,
       "title": "外汇业务岗业务主管",
       "company": "中铝财务有限责任公司",
       "brand": "中铝财务",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/rPeZW4cUC7D2CR8lm3vv90F.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1oPrbp3Ml6463nv9hn3T7Cag.ico",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=229939132590195548",
       "status": "open",
@@ -5055,7 +5453,7 @@
       ],
       "posted_at": "2026-12-04T02:14:35",
       "first_seen_at": "2026-12-04T19:11:33.465162",
-      "last_seen_at": "2026-12-27T19:11:53.771815"
+      "last_seen_at": "2026-12-28T19:11:59.837020"
     },
     {
       "id": 1192264,
@@ -5109,7 +5507,7 @@
       ],
       "posted_at": "2026-12-04T01:38:03",
       "first_seen_at": "2026-12-04T19:41:01.926368",
-      "last_seen_at": "2026-12-27T19:51:06.523278"
+      "last_seen_at": "2026-12-28T20:21:12.389399"
     },
     {
       "id": 1192801,
@@ -5171,7 +5569,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1192197,
@@ -5233,14 +5631,14 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:35:11.880382",
-      "last_seen_at": "2026-12-27T19:27:10.326709"
+      "last_seen_at": "2026-12-28T19:27:21.055251"
     },
     {
       "id": 1190803,
       "title": "人保财险-福建分公司-综合类-综合岗-2027届校招（福州）(J81051)",
       "company": "人保财险福建分公司",
       "brand": "人保财险福建分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/132bmk19tfTn2RTkWl35Xo0j.png",
       "company_tags": [
         "soe",
         "listed"
@@ -5287,14 +5685,14 @@
       "skills": [],
       "posted_at": "2026-12-03T08:39:25",
       "first_seen_at": "2026-12-03T19:01:00.064291",
-      "last_seen_at": "2026-12-27T21:36:22.308271"
+      "last_seen_at": "2026-12-28T21:44:21.905557"
     },
     {
       "id": 1190799,
       "title": "人保财险-福建分公司-综合类-车险查勘定损岗-2027届校招（福州）(J81050)",
       "company": "人保财险-福建分公司",
       "brand": "人保财险-福建分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/132bmk19tfTn2RTkWl35Xo0j.png",
       "company_tags": [
         "soe",
         "listed"
@@ -5344,7 +5742,7 @@
       "skills": [],
       "posted_at": "2026-12-03T08:39:25",
       "first_seen_at": "2026-12-03T19:01:00.064291",
-      "last_seen_at": "2026-12-27T21:36:22.308271"
+      "last_seen_at": "2026-12-28T21:44:21.905557"
     },
     {
       "id": 1187008,
@@ -5390,7 +5788,7 @@
       ],
       "posted_at": "2026-12-03T02:49:56",
       "first_seen_at": "2026-12-03T17:15:38.137083",
-      "last_seen_at": "2026-12-27T20:23:10.984007"
+      "last_seen_at": "2026-12-28T20:50:41.639243"
     },
     {
       "id": 1188586,
@@ -5441,7 +5839,7 @@
       "skills": [],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1188585,
@@ -5493,7 +5891,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1191515,
@@ -5542,7 +5940,7 @@
       "skills": [],
       "posted_at": "2026-12-02T08:20:28",
       "first_seen_at": "2026-12-03T20:00:10.911546",
-      "last_seen_at": "2026-12-27T22:38:32.767804"
+      "last_seen_at": "2026-12-28T22:38:37.719182"
     },
     {
       "id": 1186134,
@@ -5591,7 +5989,7 @@
       "skills": [],
       "posted_at": "2026-12-01T02:33:33",
       "first_seen_at": "2026-12-03T16:35:21.540612",
-      "last_seen_at": "2026-12-27T19:24:44.774324"
+      "last_seen_at": "2026-12-28T19:25:07.011343"
     },
     {
       "id": 1185821,
@@ -5648,14 +6046,14 @@
       "skills": [],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1183313,
       "title": "人保财险-广东分公司-综合类-管培生（理赔方向）-2027届校招（肇庆）(J81010)",
       "company": "人保财险广东分公司",
       "brand": "人保财险广东分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/132bmk19tfTn2RTkWl35Xo0j.png",
       "company_tags": [
         "soe",
         "listed"
@@ -5703,7 +6101,7 @@
       "skills": [],
       "posted_at": "2026-11-30T09:23:00",
       "first_seen_at": "2026-11-30T22:03:31.869582",
-      "last_seen_at": "2026-12-27T21:36:22.308271"
+      "last_seen_at": "2026-12-28T21:44:21.905557"
     }
   ]
 }
